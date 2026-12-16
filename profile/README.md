@@ -6,7 +6,7 @@ Small software studio from Indonesia. Easy to use tools, built one at a time. Mo
 
 | Product | What it is |
 | ------- | ---------- |
-| **[Pichy DB](https://github.com/pinguincharming/pichy-db)** | A slim database client for Postgres, MySQL, SQLite, SQL Server, MongoDB and Redis, with an MCP server so AI agents can use your connections. Free for Mac (Apple Silicon) and Windows. |
+| **[Pichy DB](https://github.com/pinguincharming/pichy-db)** | Free desktop client for Apple Silicon Macs and Windows x64. Group queries by connection, compare runs and chart results. Supports PostgreSQL, MySQL/MariaDB, SQLite, SQL Server, MongoDB, Redis, Cloudflare D1, S3 browsing and MCP. [Download](https://github.com/pinguincharming/pichy-db#download) |
 | **[Pichy Wedding](https://wedding.altivola.workers.dev)** | Digital wedding invitations with a link for each guest, RSVP, QR check-in, a photobooth and a disposable camera. [Source](https://github.com/pinguincharming/pichy-wedding) |
 
 ## Building blocks
